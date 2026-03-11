@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Client/Client.csproj" />
+  <Project Path="HO3.csproj" />
+  <Project Path="Server/Server.csproj" />
+</Solution>
